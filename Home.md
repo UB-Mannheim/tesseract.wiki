@@ -11,7 +11,7 @@ a Windows version. That's why we have built a Tesseract installer for Windows.
 **WARNING: Tesseract should be either installed in the directory which is suggested during the installation or in a new directory. The uninstaller removes the whole installation directory. If you installed Tesseract in an existing directory, that directory will be removed with all its subdirectories and files.**
 
 The latest installers can be downloaded here:
-* [tesseract-ocr-w64-setup-5.5.0.20241111.exe](https://github.com/tesseract-ocr/tesseract/releases/download/5.5.0/tesseract-ocr-w64-setup-5.5.0.20241111.exe) (64 bit)
+* [tesseract-ocr-w64-setup-5.5.3.20260724.exe](https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe) (64 bit)
 
 There are also [older versions for 32 and 64 bit Windows](https://digi.bib.uni-mannheim.de/tesseract/) available.
 
@@ -23,6 +23,7 @@ Historic books printed in Fraktur script are supported by the standard models _d
 In addition we [trained our own models](https://github.com/tesseract-ocr/tesstrain/wiki/GT4HistOCR) on a wide range of historic books. They are available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/). In many cases the results from those models (_Fraktur_5000000_, _frak2021_, _german_print_) are better than those from the standard models.
 
 ## History
+* [2026-07-24](https://github.com/UB-Mannheim/tesseract/commits/v5.5.3.20260724) Update Tesseract 5.5.3.
 * [2024-11-11](https://github.com/tesseract-ocr/tesseract/commits/5.5.0) Update Tesseract 5.5.0.
 * [2024-06-06](https://github.com/UB-Mannheim/tesseract/commits/v5.4.0.20240606) Update Tesseract 5.4.0.
 * [2024-05-19](https://github.com/UB-Mannheim/tesseract/commits/v5.4.0.20240519) Update Tesseract 5.4.0-rc2.
